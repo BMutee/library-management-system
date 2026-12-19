@@ -2,7 +2,7 @@
 
 namespace App\Providers;
 
-/* @chisel-registration - Disabled for LibraCore: No public staff registration */
+/* @chisel-registration - Disabled: No public staff registration */
 
 // use App\Actions\Fortify\CreateNewUser;
 /* @end-chisel-registration */
@@ -43,7 +43,7 @@ class FortifyServiceProvider extends ServiceProvider
     private function configureActions(): void
     {
         Fortify::resetUserPasswordsUsing(ResetUserPassword::class);
-        /* @chisel-registration - Disabled for LibraCore: No public staff registration */
+        /* @chisel-registration - Disabled: No public staff registration */
         // Fortify::createUsersUsing(CreateNewUser::class);
         /* @end-chisel-registration */
     }
@@ -74,7 +74,7 @@ class FortifyServiceProvider extends ServiceProvider
         ]));
         /* @end-chisel-email-verification */
 
-        /* @chisel-registration - Disabled for LibraCore: No public staff registration */
+        /* @chisel-registration - Disabled: No public staff registration */
         // Fortify::registerView(fn () => Inertia::render('auth/register', [
         //     'passwordRules' => Password::defaults()->toPasswordRulesString(),
         // ]));

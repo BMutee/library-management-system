@@ -1,5 +1,4 @@
 import inertia from '@inertiajs/vite';
-import { wayfinder } from '@laravel/vite-plugin-wayfinder';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import laravel from 'laravel-vite-plugin';
@@ -20,9 +19,6 @@ export default defineConfig({
         inertia(),
         react({ compiler: true }),
         tailwindcss(),
-        wayfinder({
-            formVariants: true,
-        }),
     ]),
     server: {
         watch: {
@@ -43,7 +39,6 @@ export default defineConfig({
             'bootstrap/ssr/**',
             'tailwind.config.js',
             'resources/js/actions/**',
-            'resources/js/components/ui/*',
             'resources/js/routes/**',
             'resources/js/wayfinder/**',
         ],

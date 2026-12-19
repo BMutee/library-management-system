@@ -167,7 +167,7 @@ return [
     */
 
     'features' => [
-        /* @chisel-registration - Disabled for LibraCore: No public staff registration */
+        /* @chisel-registration - Disabled: No public staff registration */
         // Features::registration(),
         /* @end-chisel-registration */
         Features::resetPasswords(),

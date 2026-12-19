@@ -43,6 +43,6 @@ class RegistrationTest extends TestCase
         ])->assertNotFound();
         $this->assertGuest();
         $this->assertDatabaseCount('users', 0);
-        $this->assertFalse(Features::enabled(Features::registration()), 'Public registration should be disabled for LibraCore.');
+        $this->assertFalse(Features::enabled(Features::registration()), 'Public staff registration should remain disabled.');
     }
 }

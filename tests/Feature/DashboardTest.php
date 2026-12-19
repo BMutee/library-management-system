@@ -2,8 +2,10 @@
 
 namespace Tests\Feature;
 
+use App\Enums\UserRole;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Gate;
 use Tests\TestCase;
 
 class DashboardTest extends TestCase
@@ -19,6 +21,10 @@ class DashboardTest extends TestCase
     public function test_authenticated_users_can_visit_the_dashboard()
     {
         $user = User::factory()->create();
+        $this->assertSame(UserRole::Librarian, $user->fresh()->role);
+        $this->assertTrue(Gate::has('library.access'));
+        $this->assertTrue(in_array($user->role, [UserRole::Admin, UserRole::Librarian], true));
+        $this->assertTrue(Gate::forUser($user)->allows('library.access'));
         $this->actingAs($user);
 
         $response = $this->get(route('dashboard'));

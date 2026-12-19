@@ -3,9 +3,10 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vp build",
-        "build:ssr": "vp build && vp build --ssr",
-        "dev": "vp dev",
+        "generate:routes": "php artisan wayfinder:generate --with-form",
+        "build": "npm run generate:routes && vp build",
+        "build:ssr": "npm run generate:routes && vp build && vp build --ssr",
+        "dev": "npm run generate:routes && vp dev",
         "check": "vp check",
         "check:fix": "vp check --fix",
         "types:check": "tsc --noEmit"

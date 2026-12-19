@@ -2,12 +2,8 @@
 
 namespace App\Providers;
 
-use App\BusinessIdentity\BusinessAccess;
-use App\BusinessIdentity\RestrictedStaffVerifier;
-use App\BusinessIdentity\StaffVerifier;
-use App\Infrastructure\BusinessDatabase\BusinessCredentialProvider;
-use App\Infrastructure\BusinessDatabase\BusinessDatabaseConfig;
-use App\Infrastructure\BusinessDatabase\LocalCredentialProvider;
+use App\Enums\UserRole;
+use App\Models\User;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
@@ -28,11 +24,6 @@ class AppServiceProvider extends ServiceProvider
             throw new \LogicException('Only SQLite is permitted for framework storage.');
         }
         config(['database.connections' => ['sqlite' => $sqlite]]);
-        $this->app->bind(StaffVerifier::class, RestrictedStaffVerifier::class);
-        $this->app->bind(BusinessDatabaseConfig::class,
-            fn () => new BusinessDatabaseConfig(config('business')));
-        $this->app->bind(BusinessCredentialProvider::class,
-            fn () => new LocalCredentialProvider);
     }
 
     /**
@@ -41,7 +32,8 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->configureDefaults();
-        Gate::define('business', [BusinessAccess::class, 'allows']);
+        Gate::define('library.access', fn (User $user): bool => in_array($user->role, [UserRole::Admin, UserRole::Librarian], true));
+        Gate::define('library.admin', fn (User $user): bool => $user->role === UserRole::Admin);
     }
 
     /**

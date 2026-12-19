@@ -7,6 +7,14 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@font-face {
+    font-family: 'Library Pashto';
+    src: url('../fonts/calibri.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 @theme {
     --font-sans:
         'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
@@ -62,74 +70,74 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
+    --background: oklch(0.978 0.012 100);
+    --foreground: oklch(0.23 0.028 158);
+    --card: oklch(0.997 0.004 100);
+    --card-foreground: oklch(0.23 0.028 158);
+    --popover: oklch(0.997 0.004 100);
+    --popover-foreground: oklch(0.23 0.028 158);
+    --primary: oklch(0.405 0.105 157);
+    --primary-foreground: oklch(0.985 0.01 100);
+    --secondary: oklch(0.936 0.022 150);
+    --secondary-foreground: oklch(0.32 0.055 157);
+    --muted: oklch(0.95 0.014 100);
+    --muted-foreground: oklch(0.52 0.028 158);
+    --accent: oklch(0.92 0.045 151);
+    --accent-foreground: oklch(0.3 0.06 157);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.87 0 0);
-    --chart-1: oklch(0.646 0.222 41.116);
-    --chart-2: oklch(0.6 0.118 184.704);
-    --chart-3: oklch(0.398 0.07 227.392);
-    --chart-4: oklch(0.828 0.189 84.429);
-    --chart-5: oklch(0.769 0.188 70.08);
+    --border: oklch(0.89 0.022 154);
+    --input: oklch(0.89 0.022 154);
+    --ring: oklch(0.58 0.09 157);
+    --chart-1: oklch(0.49 0.12 157);
+    --chart-2: oklch(0.68 0.11 92);
+    --chart-3: oklch(0.58 0.12 225);
+    --chart-4: oklch(0.72 0.14 55);
+    --chart-5: oklch(0.62 0.12 320);
     --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.87 0 0);
+    --sidebar: oklch(0.963 0.012 100);
+    --sidebar-foreground: oklch(0.23 0.028 158);
+    --sidebar-primary: oklch(0.405 0.105 157);
+    --sidebar-primary-foreground: oklch(0.985 0.01 100);
+    --sidebar-accent: oklch(0.92 0.045 151);
+    --sidebar-accent-foreground: oklch(0.3 0.06 157);
+    --sidebar-border: oklch(0.89 0.022 154);
+    --sidebar-ring: oklch(0.58 0.09 157);
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.145 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.145 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.985 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
+    --background: oklch(0.19 0.025 158);
+    --foreground: oklch(0.95 0.014 100);
+    --card: oklch(0.225 0.028 158);
+    --card-foreground: oklch(0.95 0.014 100);
+    --popover: oklch(0.225 0.028 158);
+    --popover-foreground: oklch(0.95 0.014 100);
+    --primary: oklch(0.77 0.11 151);
+    --primary-foreground: oklch(0.22 0.045 158);
+    --secondary: oklch(0.29 0.035 158);
+    --secondary-foreground: oklch(0.92 0.018 100);
+    --muted: oklch(0.27 0.03 158);
+    --muted-foreground: oklch(0.72 0.025 150);
+    --accent: oklch(0.32 0.055 157);
+    --accent-foreground: oklch(0.94 0.018 100);
     --destructive: oklch(0.396 0.141 25.723);
     --destructive-foreground: oklch(0.637 0.237 25.331);
-    --border: oklch(0.269 0 0);
-    --input: oklch(0.269 0 0);
-    --ring: oklch(0.439 0 0);
-    --chart-1: oklch(0.488 0.243 264.376);
-    --chart-2: oklch(0.696 0.17 162.48);
-    --chart-3: oklch(0.769 0.188 70.08);
-    --chart-4: oklch(0.627 0.265 303.9);
-    --chart-5: oklch(0.645 0.246 16.439);
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.985 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(0.269 0 0);
-    --sidebar-ring: oklch(0.439 0 0);
+    --border: oklch(0.34 0.025 158);
+    --input: oklch(0.34 0.025 158);
+    --ring: oklch(0.63 0.09 151);
+    --chart-1: oklch(0.72 0.11 151);
+    --chart-2: oklch(0.78 0.12 92);
+    --chart-3: oklch(0.7 0.12 225);
+    --chart-4: oklch(0.76 0.14 55);
+    --chart-5: oklch(0.7 0.12 320);
+    --sidebar: oklch(0.21 0.027 158);
+    --sidebar-foreground: oklch(0.95 0.014 100);
+    --sidebar-primary: oklch(0.77 0.11 151);
+    --sidebar-primary-foreground: oklch(0.22 0.045 158);
+    --sidebar-accent: oklch(0.32 0.055 157);
+    --sidebar-accent-foreground: oklch(0.94 0.018 100);
+    --sidebar-border: oklch(0.34 0.025 158);
+    --sidebar-ring: oklch(0.63 0.09 151);
 }
 
 @layer base {
@@ -139,5 +147,32 @@
 
     body {
         @apply bg-background text-foreground;
+    }
+
+    html[dir='rtl'] {
+        --font-sans: Tahoma, 'Noto Sans Arabic', Arial, sans-serif;
+    }
+
+    html[lang='fa'],
+    html[lang='ps'] {
+        --font-sans:
+            'Library Pashto', Tahoma, 'Noto Sans Arabic', Arial, sans-serif;
+    }
+
+    html[dir='rtl'] .text-left {
+        text-align: right !important;
+    }
+
+    html[dir='rtl'] .text-right {
+        text-align: left !important;
+    }
+
+    html[dir='rtl'] input[type='email'],
+    html[dir='rtl'] input[type='tel'],
+    html[dir='rtl'] input[type='url'],
+    html[dir='rtl'] input[type='number'],
+    html[dir='rtl'] input[type='date'] {
+        direction: ltr;
+        text-align: left;
     }
 }

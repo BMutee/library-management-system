@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Settings\LibrarySettingsController;
 use App\Http\Controllers\Settings\ProfileController;
 use App\Http\Controllers\Settings\SecurityController;
 /* @chisel-password-confirmation */
@@ -12,6 +13,11 @@ Route::middleware(['auth'])->group(function () {
 
     Route::get('settings/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('settings/profile', [ProfileController::class, 'update'])->name('profile.update');
+});
+
+Route::middleware(['auth', 'verified', 'can:library.admin'])->group(function () {
+    Route::get('settings/library', [LibrarySettingsController::class, 'edit'])->name('library-settings.edit');
+    Route::put('settings/library', [LibrarySettingsController::class, 'update'])->name('library-settings.update');
 });
 
 Route::middleware(['auth', 'verified'])->group(function () {

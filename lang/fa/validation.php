@@ -1,0 +1,46 @@
+<?php
+
+return [
+    'accepted' => 'پذیرفتن فیلد :attribute الزامی است.',
+    'after' => ':attribute باید تاریخی پس از :date باشد.',
+    'before_or_equal' => ':attribute باید پیش از یا برابر با :date باشد.',
+    'boolean' => 'فیلد :attribute باید درست یا نادرست باشد.',
+    'between' => [
+        'numeric' => ':attribute باید بین :min و :max باشد.',
+        'file' => ':attribute باید بین :min و :max کیلوبایت باشد.',
+        'string' => ':attribute باید بین :min و :max نویسه باشد.',
+        'array' => ':attribute باید بین :min و :max مورد داشته باشد.',
+    ],
+    'date' => 'فیلد :attribute یک تاریخ معتبر نیست.',
+    'email' => 'فیلد :attribute باید یک نشانی ایمیل معتبر باشد.',
+    'exists' => ':attribute انتخاب‌شده معتبر نیست.',
+    'image' => 'فیلد :attribute باید یک تصویر باشد.',
+    'in' => ':attribute انتخاب‌شده معتبر نیست.',
+    'integer' => 'فیلد :attribute باید عدد صحیح باشد.',
+    'max' => [
+        'numeric' => ':attribute نباید بیشتر از :max باشد.',
+        'file' => 'حجم :attribute نباید بیشتر از :max کیلوبایت باشد.',
+        'string' => ':attribute نباید بیشتر از :max نویسه باشد.',
+        'array' => ':attribute نباید بیشتر از :max مورد داشته باشد.',
+    ],
+    'mimes' => 'فیلد :attribute باید از نوع فایل زیر باشد: :values.',
+    'min' => [
+        'numeric' => ':attribute باید دست‌کم :min باشد.',
+        'file' => 'حجم :attribute باید دست‌کم :min کیلوبایت باشد.',
+        'string' => ':attribute باید دست‌کم :min نویسه باشد.',
+        'array' => ':attribute باید دست‌کم :min مورد داشته باشد.',
+    ],
+    'required' => 'فیلد :attribute الزامی است.',
+    'string' => 'فیلد :attribute باید متن باشد.',
+    'unique' => 'این :attribute قبلاً ثبت شده است.',
+    'attributes' => [
+        'library_name' => 'نام کتابخانه',
+        'welcome_message_en' => 'پیام خوش‌آمدگویی انگلیسی',
+        'welcome_message_fa' => 'پیام خوش‌آمدگویی فارسی',
+        'welcome_message_ps' => 'پیام خوش‌آمدگویی پشتو',
+        'contact_email' => 'ایمیل تماس',
+        'loan_period_days' => 'مدت امانت',
+        'max_active_loans' => 'حداکثر امانت فعال',
+        'logo' => 'نشان کتابخانه',
+    ],
+];

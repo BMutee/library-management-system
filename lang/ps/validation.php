@@ -1,0 +1,46 @@
+<?php
+
+return [
+    'accepted' => 'د :attribute منل اړین دي.',
+    'after' => ':attribute باید له :date وروسته نېټه وي.',
+    'before_or_equal' => ':attribute باید له :date مخکې یا هماغه نېټه وي.',
+    'boolean' => ':attribute باید رښتیا یا دروغ وي.',
+    'between' => [
+        'numeric' => ':attribute باید د :min او :max ترمنځ وي.',
+        'file' => 'د :attribute اندازه باید د :min او :max کیلوبایټ ترمنځ وي.',
+        'string' => ':attribute باید د :min او :max تورو ترمنځ وي.',
+        'array' => ':attribute باید د :min او :max توکو ترمنځ ولري.',
+    ],
+    'date' => ':attribute سمه نېټه نه ده.',
+    'email' => ':attribute باید سمه ایمیل پته وي.',
+    'exists' => 'ټاکل شوی :attribute سم نه دی.',
+    'image' => ':attribute باید انځور وي.',
+    'in' => 'ټاکل شوی :attribute سم نه دی.',
+    'integer' => ':attribute باید بشپړ عدد وي.',
+    'max' => [
+        'numeric' => ':attribute باید له :max څخه ډېر نه وي.',
+        'file' => 'د :attribute اندازه باید له :max کیلوبایټ څخه ډېره نه وي.',
+        'string' => ':attribute باید له :max تورو ډېر نه وي.',
+        'array' => ':attribute باید له :max څخه ډېر توکي ونه لري.',
+    ],
+    'mimes' => ':attribute باید له دې ډولونو څخه وي: :values.',
+    'min' => [
+        'numeric' => ':attribute باید لږ تر لږه :min وي.',
+        'file' => 'د :attribute اندازه باید لږ تر لږه :min کیلوبایټ وي.',
+        'string' => ':attribute باید لږ تر لږه :min توري ولري.',
+        'array' => ':attribute باید لږ تر لږه :min توکي ولري.',
+    ],
+    'required' => 'د :attribute ډکول اړین دي.',
+    'string' => ':attribute باید متن وي.',
+    'unique' => 'دا :attribute مخکې ثبت شوی دی.',
+    'attributes' => [
+        'library_name' => 'د کتابتون نوم',
+        'welcome_message_en' => 'د انګلیسي ښه راغلاست پیغام',
+        'welcome_message_fa' => 'د فارسي ښه راغلاست پیغام',
+        'welcome_message_ps' => 'د پښتو ښه راغلاست پیغام',
+        'contact_email' => 'د اړیکې ایمیل',
+        'loan_period_days' => 'د پور موده',
+        'max_active_loans' => 'د فعالو پورونو اعظمي شمېر',
+        'logo' => 'د کتابتون نښه',
+    ],
+];

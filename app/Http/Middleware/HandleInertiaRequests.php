@@ -2,7 +2,9 @@
 
 namespace App\Http\Middleware;
 
+use App\Models\LibrarySetting;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Storage;
 use Inertia\Middleware;
 
 class HandleInertiaRequests extends Middleware
@@ -35,9 +37,29 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
+        $librarySettings = LibrarySetting::current();
+
         return [
             ...parent::share($request),
-            'name' => config('app.name'),
+            'name' => $librarySettings->library_name,
+            'library' => [
+                'name' => $librarySettings->library_name,
+                'logoUrl' => $librarySettings->logo_path
+                    ? Storage::disk('public')->url($librarySettings->logo_path)
+                    : null,
+                'contactEmail' => $librarySettings->contact_email,
+                'phone' => $librarySettings->phone,
+                'address' => $librarySettings->address,
+                'welcomeMessage' => match (app()->getLocale()) {
+                    'fa' => $librarySettings->welcome_message_fa,
+                    'ps' => $librarySettings->welcome_message_ps,
+                    default => $librarySettings->welcome_message_en,
+                },
+                'loanPeriodDays' => $librarySettings->loan_period_days,
+                'maxActiveLoans' => $librarySettings->max_active_loans,
+            ],
+            'locale' => app()->getLocale(),
+            'direction' => in_array(app()->getLocale(), ['fa', 'ps'], true) ? 'rtl' : 'ltr',
             'auth' => [
                 'user' => $request->user(),
             ],
